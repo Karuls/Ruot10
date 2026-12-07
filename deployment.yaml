@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flowershop-server
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: flowershop-server
+  template:
+    metadata:
+      labels:
+        app: flowershop-server
+    spec:
+      containers:
+        - name: server
+          image: flowershop-flowershop-server:error
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5050
+          env:
+            - name: APP_MODE
+              valueFrom:
+                configMapKeyRef:
+                  name: flowershop-config
+                  key: APP_MODE

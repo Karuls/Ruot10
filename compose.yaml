@@ -1,0 +1,34 @@
+version: "3.8"
+
+services:
+  flowershop-server:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: flowershop-server
+    ports:
+      - "5050:5050"
+    environment:
+      - DB_PATH=/app/data/primary.db
+      - REPLICA_DB_PATH=/app/data/replica.db
+    volumes:
+      - db-data:/app/data
+    networks:
+      - flower-network
+    depends_on:
+      - db-init
+
+  db-init: 
+    image: alpine:latest
+    command: sh -c "mkdir -p /app/data && chmod 777 /app/data"
+    volumes:
+      - db-data:/app/data
+    networks:
+      - flower-network
+
+volumes:
+  db-data:
+
+networks:
+  flower-network:
+    driver: bridge
