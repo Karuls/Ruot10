@@ -11,14 +11,13 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client", "Client\Client.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{24BCDDD9-7FE0-4849-A6B8-8BF1D433702F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerSemaphore", "ServerSemaphore\ServerSemaphore.csproj", "{356B8529-A7E3-194B-55C1-2AEF32389788}"
-EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
 	ProjectSection(SolutionItems) = preProject
 		compose.yaml = compose.yaml
 		configmap.yaml = configmap.yaml
 		deployment.yaml = deployment.yaml
 		Dockerfile = Dockerfile
+		Jenkinsfile = Jenkinsfile
 		service.yaml = service.yaml
 		start.bat = start.bat
 	EndProjectSection
@@ -81,18 +80,6 @@ Global
 		{24BCDDD9-7FE0-4849-A6B8-8BF1D433702F}.Release|x64.Build.0 = Release|Any CPU
 		{24BCDDD9-7FE0-4849-A6B8-8BF1D433702F}.Release|x86.ActiveCfg = Release|Any CPU
 		{24BCDDD9-7FE0-4849-A6B8-8BF1D433702F}.Release|x86.Build.0 = Release|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Debug|x64.Build.0 = Debug|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Debug|x86.Build.0 = Debug|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Release|Any CPU.Build.0 = Release|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Release|x64.ActiveCfg = Release|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Release|x64.Build.0 = Release|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Release|x86.ActiveCfg = Release|Any CPU
-		{356B8529-A7E3-194B-55C1-2AEF32389788}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
