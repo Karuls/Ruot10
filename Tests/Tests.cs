@@ -498,7 +498,7 @@ public class Tests
 
         Task.WaitAll(tasks.ToArray());
 
-        Assert.Equal(50, successCount);
+        Assert.Equal(999, successCount);
 
        
         using (var conn = new Microsoft.Data.Sqlite.SqliteConnection($"Data Source={dbPath}"))
